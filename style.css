@@ -1,0 +1,137 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style:normal;
+}
+header .header-container{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px auto;
+}
+header .header-container .logo {
+    display: flex;
+    align-items: center;
+}
+header .header-container .logo img{
+    height: 35px;
+    width: 35px;
+}
+header .header-container .profile {
+    display: flex;
+    align-items: center;
+}
+header .header-container .profile img{
+    height: 25px;
+    width: 25px;
+}
+header .header-container .profile svg{
+    height: 15px;
+    width: 15px;
+}
+main .header-part{
+    width: 50%;
+    margin: 0px auto;
+    margin-bottom: 20px;
+    text-align: center;
+}
+main .header-part h1{
+    margin: 0px;
+}
+main .grid-container{
+    width: 70%;
+    margin: 0px auto;
+    margin-bottom: 50px;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: auto auto ;
+    grid-template-rows: auto auto ;
+}
+main .grid-container .grid{
+    border: 1px solid rgb(from color r g b);
+    background-color: rgb(229, 242, 253);
+    padding: 15px;
+    border-radius: 20px;
+}
+main .grid-container #first-grid{
+    grid-row: 1/3;
+    grid-column: 1/3;
+}
+main .grid-container #first-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+main .grid-container #first-grid .left-side{
+    width: 50%;
+}
+main .grid-container #first-grid .right-side svg{
+    height: 250px;
+    width: 250px;
+}
+main .grid-container #second-grid{
+    grid-row: 1/2;
+    grid-column: 3/4;
+}
+main .grid-container #third-grid{
+    grid-row: 2/3 ;
+    grid-column: 3/4;
+}
+main .grid-container #fourth-grid{
+    grid-row: 3/4;
+    grid-column: 1/2;
+}
+main .grid-container #fourth-grid .top{
+    display: flex;
+    align-items: center;
+}
+main .grid-container #fourth-grid .top h4{
+    margin-right: 10px;
+}
+main .grid-container #fourth-grid .mood .bottom {
+    background-color:rgb(0, 60, 128) ;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+}
+main .grid-container #fourth-grid .mood .bottom svg {
+    width: 15px;
+    height: 15px;
+}
+main .grid-container #fourth-grid .sleep .bottom {
+    background-color:rgb(5, 161, 185) ;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+}
+main .grid-container  #fifth-grid{
+    grid-row: 3/4;
+    grid-column: 2/4;
+}
+main .grid-container #fifth-grid img{
+    width: 100%;
+    height: 300px;
+}
+
+/* RESPONSIVENESS */
+@media(min-width:768px){
+
+}
+@media(max-width:768px){
+    main .header-part{
+        width: 90%;
+    }
+    main .grid-container{
+        width: 90%;
+        margin: 0px auto;
+        margin-bottom: 50px;
+        display: flex;
+        flex-direction: column;
+    }
+    main .grid-container #first-grid .right-side svg{
+        height: 200px;
+        width: 200px;
+    }
+}
